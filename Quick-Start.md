@@ -209,9 +209,9 @@ See [[CLI Commands]] for full reference.
 
 ## Getting Help
 
-- **Questions:** [GitHub Discussions](https://github.com/yourusername/engineerdna/discussions)
-- **Bugs:** [GitHub Issues](https://github.com/yourusername/engineerdna/issues)
-- **Need a feature:** [Open a feature request](https://github.com/yourusername/engineerdna/issues/new)
+- **Questions:** [GitHub Discussions](https://github.com/engineerdna/engineerdna/discussions)
+- **Bugs:** [GitHub Issues](https://github.com/engineerdna/engineerdna/issues)
+- **Need a feature:** [Open a feature request](https://github.com/engineerdna/engineerdna/issues/new)
 
 ---
 
