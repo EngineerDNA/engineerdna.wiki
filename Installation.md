@@ -16,7 +16,7 @@ brew install engineerdna
 
 1. Download the latest release:
    ```bash
-   curl -LO https://github.com/yourusername/engineerdna/releases/latest/download/engineerdna-darwin-amd64
+   curl -LO https://github.com/engineerdna/engineerdna/releases/latest/download/engineerdna-darwin-amd64
    ```
 
 2. Make it executable:
@@ -52,7 +52,7 @@ curl -fsSL https://engineerdna.com/install.sh | sh
 
 **Debian/Ubuntu (apt):**
 ```bash
-wget https://github.com/yourusername/engineerdna/releases/latest/download/engineerdna_1.0.0_amd64.deb
+wget https://github.com/engineerdna/engineerdna/releases/latest/download/engineerdna_1.0.0_amd64.deb
 sudo dpkg -i engineerdna_1.0.0_amd64.deb
 ```
 
@@ -65,7 +65,7 @@ yay -S engineerdna
 
 1. Download the binary:
    ```bash
-   curl -LO https://github.com/yourusername/engineerdna/releases/latest/download/engineerdna-linux-amd64
+   curl -LO https://github.com/engineerdna/engineerdna/releases/latest/download/engineerdna-linux-amd64
    ```
 
 2. Make it executable:
@@ -96,7 +96,7 @@ choco install engineerdna
 
 ### Manual Installation
 
-1. Download [engineerdna-windows-amd64.exe](https://github.com/yourusername/engineerdna/releases/latest)
+1. Download [engineerdna-windows-amd64.exe](https://github.com/engineerdna/engineerdna/releases/latest)
 2. Rename to `engineerdna.exe`
 3. Add to PATH or move to a directory already in PATH
 4. Verify: `engineerdna version`
@@ -128,7 +128,7 @@ Requirements:
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/engineerdna.git
+git clone https://github.com/engineerdna/engineerdna.git
 cd engineerdna
 
 # Build
@@ -229,5 +229,5 @@ Or manually delete the binary and `%USERPROFILE%\.engineerdna` folder.
   ```
 
 **Still having issues?**
-- [Open an issue](https://github.com/yourusername/engineerdna/issues)
-- [Ask in Discussions](https://github.com/yourusername/engineerdna/discussions)
+- [Open an issue](https://github.com/engineerdna/engineerdna/issues)
+- [Ask in Discussions](https://github.com/engineerdna/engineerdna/discussions)
