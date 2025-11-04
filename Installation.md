@@ -1,4 +1,4 @@
-# Installation
+
 
 EngineerDNA is distributed as a single binary with no dependencies. Choose your platform below.
 
