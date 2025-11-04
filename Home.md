@@ -19,11 +19,11 @@ See [Installation Guide](Installation) for other platforms.
 
 ## Need Help?
 
-- [GitHub Discussions](https://github.com/yourusername/engineerdna/discussions)
-- [GitHub Issues](https://github.com/yourusername/engineerdna/issues)
+- [GitHub Discussions](https://github.com/engineerdna/engineerdna/discussions)
+- [GitHub Issues](https://github.com/engineerdna/engineerdna/issues)
 
 ## Resources
 
 - [Main Website](https://engineerdna.com)
-- [GitHub Repository](https://github.com/yourusername/engineerdna)
+- [GitHub Repository](https://github.com/engineerdna/engineerdna)
 ```
